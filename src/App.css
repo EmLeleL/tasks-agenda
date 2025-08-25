@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #d3d3d3, #add8e6); /* grey → light blue */
+  display: flex;
+  justify-content: center;
+}
+
+/* Main container */
+.main {
+  max-width: 1300px;
+  padding: 10px;  
+}

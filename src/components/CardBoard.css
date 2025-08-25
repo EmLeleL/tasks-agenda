@@ -1,0 +1,14 @@
+/* Section with TaskCards */
+.section {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 300px)); /* 5 columns, each max 150px */
+  gap: 40px;
+  justify-content: center; /* center cards if fewer fit */
+}
+
+/* Responsive: switch to 4 columns on smaller screens */
+@media (max-width: 900px) {
+  .section {
+    grid-template-columns: repeat(4, minmax(0, 200px));
+  }
+}
